@@ -1,5 +1,3 @@
-# Product-API
-
 # 📦 Produtos API — Spring Boot Study Project
 
 This project is my **first Spring Boot application**, created with the goal of **learning, practicing, and improving my backend development skills**.
